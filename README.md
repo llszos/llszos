@@ -1,6 +1,6 @@
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A8E6CF,100:5FB38E&height=180&section=header&text=Hi,%20I'm%20Minju%20Kim&fontSize=48&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" />
 
-# Hi, I'm Minju Kim 👋
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7BC8A4&center=true&vCenter=true&width=500&lines=Backend+Developer;Building+safe+%26+reliable+services;Spring+%7C+Django+%7C+AWS" alt="Typing SVG" />
 
