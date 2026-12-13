@@ -1,16 +1,58 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**llszos/llszos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Minju Kim 👋
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7BC8A4&center=true&vCenter=true&width=500&lines=Backend+Developer;Building+safe+%26+reliable+services;Spring+%7C+Django+%7C+AWS" alt="Typing SVG" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://komarev.com/ghpvc/?username=llszos&style=flat-square&color=7BC8A4&label=Profile+Views" />
+
+📧 qqpp9968@gmail.com
+
+</div>
+
+<br/>
+
+## 🌱 About
+
+- 🎓 서울여자대학교 경제학과 · 소프트웨어융합학과 · GPA **4.32** / 4.5
+- 💻 Backend Development · Cloud Infrastructure · CI/CD
+- 🦁 멋쟁이사자처럼 대학 14기 · Backend
+- 🌏 UMC 11기 · Web (Full-stack)
+
+<br/>
+
+## 🛠 Tech Stack
+
+| | |
+| :-- | :-- |
+| **Language** | <img src="https://skillicons.dev/icons?i=java,py,js,ts&theme=dark" height="40" /> |
+| **Backend & DB** | <img src="https://skillicons.dev/icons?i=spring,hibernate,django,mysql&theme=dark" height="40" /> |
+| **Infra** | <img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux&theme=dark" height="40" /> |
+| **CI/CD** | <img src="https://skillicons.dev/icons?i=githubactions,gradle&theme=dark" height="40" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,idea,postman,notion&theme=dark" height="40" /> |
+| **Also** | ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white) ![Testcontainers](https://img.shields.io/badge/Testcontainers-2D9CDB?style=flat-square&logo=testcontainers&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white) |
+
+<br/>
+
+## 🚀 Projects
+
+| Project | Description | Role | Stack |
+| :-- | :-- | :-- | :-- |
+| 🤝 [**곁**](https://github.com/llszos/LIKELION_14th_2SWU_BE) | 아플 때를 함께 준비하는 생활 안전망 서비스 | BE Lead · 안심카드·정보 공유 API · CI/CD 배포 | Spring Boot, JPA, MySQL(RDS), AWS EC2, Docker, GitHub Actions |
+| ♞ [**나이트의 길**](https://github.com/night-challenge/night-backend) | 나이트의 이동 궤적을 별자리 각인으로 만드는 AI 서비스 (MCM Night Challenge) | BE · 각인 신청·마이페이지 API · Railway 배포 | Spring Boot, MySQL, OpenAI API, Railway |
+| 🪴 [**HERb**](https://github.com/2026-HERETHON/2026-herethon-17) | 완경기 여성을 위한 증상 기록 셀프케어 서비스 (2026 여기톤) | BE · 계정·증상 트래커·패턴 리포트 | Django, SQLite |
+| 🌿 [**소요 SOYO**](https://github.com/soyo-project/soyo-backend) | 산책 코스를 공유하는 커뮤니티 서비스 | Backend | Django, SQLite |
+
+<br/>
+
+## 📜 Certificates
+
+- 정보처리기사 · 한국산업인력공단
+- SQL 개발자 (SQLD) · 한국데이터산업진흥원
+- 데이터분석 준전문가 (ADsP) · 한국데이터산업진흥원
+
+<br/>
+
+## 🌃 Contributions
+
+<img src="https://github.com/llszos/llszos/raw/main/profile-3d-contrib/profile-night-green.svg" width="100%" />
