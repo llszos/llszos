@@ -37,10 +37,10 @@
 
 | Project | Description | Role | Stack |
 | :-- | :-- | :-- | :-- |
-| 🤝 [**곁**](https://github.com/llszos/LIKELION_14th_2SWU_BE) | 아플 때를 함께 준비하는 생활 안전망 서비스 | BE Lead · 안심카드 API · CI/CD 배포 | Spring Boot, MySQL, AWS, Docker |
-| ♞ [**나이트의 길**](https://github.com/night-challenge/night-backend) | 체스 궤적을 별자리 각인으로 만드는 AI 서비스 | BE · 각인 신청 API · Railway 배포 | Spring Boot, MySQL, OpenAI API, Railway |
-| 🪴 [**HERb**](https://github.com/2026-HERETHON/2026-herethon-17) | 완경기 여성을 위한 증상 기록 셀프케어 서비스 | BE · 계정 API · 증상 기록·리포트 | Python, Django, SQLite |
-| 🌿 [**소요**](https://github.com/soyo-project/soyo-backend) | 산책 코스를 기록·공유하는 커뮤니티 서비스 | BE · JWT 인증 · 그룹 API | Python, Django, SQLite, JWT |
+| 🤝 [**곁**](https://github.com/llszos/LIKELION_14th_2SWU_BE) | 아플 때 필요한 정보와 도움을 미리 나눠 두는 생활 안전망 서비스 | BE Lead · 안심카드·접근 권한 API · ERD/API 설계 · CI/CD 배포 | Spring Boot, MySQL, AWS, Docker |
+| ♞ [**나이트의 길**](https://github.com/night-challenge/night-backend) | 체스 나이트의 이동 궤적을 별자리로 바꿔 제품에 새기는 AI 각인 서비스 | BE · 각인 신청·마이페이지 API · ERD/API 명세 · Railway 배포 | Spring Boot, MySQL, OpenAI API, Railway |
+| 🪴 [**HERb**](https://github.com/2026-HERETHON/2026-herethon-17) | 완경기 여성이 증상을 기록하고 변화 패턴을 확인하는 셀프케어 서비스 | BE · 계정 · 증상 트래커 · 패턴 리포트 | Python, Django, SQLite |
+| 🌿 [**소요**](https://github.com/soyo-project/soyo-backend) | 산책 코스를 지도·캘린더로 기록하고 그룹과 공유하는 커뮤니티 서비스 | BE · 회원가입·로그인 · JWT 인증 · 그룹 API | Python, Django, SQLite, JWT |
 
 <br/>
 
