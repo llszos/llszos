@@ -4,8 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7BC8A4&center=true&vCenter=true&width=500&lines=Backend+Developer;Building+safe+%26+reliable+services;Spring+%7C+Django+%7C+AWS" alt="Typing SVG" />
 
-<img src="https://komarev.com/ghpvc/?username=llszos&style=flat-square&color=7BC8A4&label=Profile+Views" />
-
 📧 qqpp9968@gmail.com
 
 </div>
@@ -15,7 +13,6 @@
 ## 🌱 About
 
 - 🎓 서울여자대학교 경제학과 · 소프트웨어융합학과 · GPA **4.32** / 4.5
-- 💻 Backend Development · Cloud Infrastructure · CI/CD
 - 🦁 멋쟁이사자처럼 대학 14기 · Backend
 - 🌏 UMC 11기 · Web (Full-stack)
 
@@ -41,7 +38,7 @@
 | 🤝 [**곁**](https://github.com/llszos/LIKELION_14th_2SWU_BE) | 아플 때를 함께 준비하는 생활 안전망 서비스 | BE Lead · 안심카드·정보 공유 API · CI/CD 배포 | Spring Boot, JPA, MySQL(RDS), AWS EC2, Docker, GitHub Actions |
 | ♞ [**나이트의 길**](https://github.com/night-challenge/night-backend) | 나이트의 이동 궤적을 별자리 각인으로 만드는 AI 서비스 (MCM Night Challenge) | BE · 각인 신청·마이페이지 API · Railway 배포 | Spring Boot, MySQL, OpenAI API, Railway |
 | 🪴 [**HERb**](https://github.com/2026-HERETHON/2026-herethon-17) | 완경기 여성을 위한 증상 기록 셀프케어 서비스 (2026 여기톤) | BE · 계정·증상 트래커·패턴 리포트 | Django, SQLite |
-| 🌿 [**소요 SOYO**](https://github.com/soyo-project/soyo-backend) | 산책 코스를 공유하는 커뮤니티 서비스 | Backend | Django, SQLite |
+| 🌿 [**소요**](https://github.com/soyo-project/soyo-backend) | 산책 코스를 공유하는 커뮤니티 서비스 | BE · 회원·JWT 인증 · 그룹 API | Django, SQLite |
 
 <br/>
 
